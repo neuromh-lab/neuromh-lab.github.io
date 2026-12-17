@@ -41,6 +41,14 @@ A central aim is to move beyond symptom-based classification toward **transdiagn
 ::: {.news-grid}
 
 ::: {.news-card}
+[December 2026]{.news-date}
+
+#### New publication
+
+"Relief and Reward, Yet Losing Ground: A Developmental Psychopathology Perspective on Cannabis Use and ADHD in Young People" published in *Clinical Child and Family Psychology Review*. [[DOI](https://doi.org/10.1007/s10567-026-00595-1)]{.pub-doi}
+:::
+
+::: {.news-card}
 [July 2026]{.news-date}
 
 #### Grant awarded
@@ -78,14 +86,6 @@ Donkers & van Boxtel (2004), "The N2 in go/no-go tasks reflects conflict monitor
 #### New publication
 
 "Autism and Hikikomori Risk: A Link Beyond Other Psychopathologies, and Their Relationship to Loneliness and Solitude" published in *Journal of Autism and Developmental Disorders*. [[DOI](https://doi.org/10.1007/s10803-025-07180-5)]{.pub-doi}
-:::
-
-::: {.news-card}
-[June 2025]{.news-date}
-
-#### New publication
-
-"Caught in the Web of the Net? Part II: A Motivation-Based Developmental Psychopathology Model for the Aberrant Internet Use in (Young) People with Autism Spectrum Disorder" published in *Clinical Child and Family Psychology Review*. [[DOI](https://doi.org/10.1007/s10567-025-00539-1)]{.pub-doi}
 :::
 
 :::
